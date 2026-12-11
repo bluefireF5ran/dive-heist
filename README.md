@@ -22,13 +22,13 @@
 
 **Dive Heist** is a fast-paced roguelike where the only way forward is **down**. You dive through a
 procedurally generated shaft, shooting beneath your feet and stomping enemies to stay airborne.
-Every kill in mid-air feeds a combo that you only cash in when you land — so each jump is a
+Every kill in mid-air feeds a combo that you only cash in when you land, so each jump is a
 risk/reward decision: keep falling for a bigger payout, or touch down and bank what you have?
 
 Between levels you spend your loot in rest rooms (shops, treasure vaults, weapon armories) and
 pick a perk to shape your build. A rising red hazard from above keeps you from playing it safe.
 
-The demo contains **two complete eras — Prison and Factory — with 6 levels and 2 bosses**.
+The demo contains **two complete eras (Prison and Factory) with 6 levels and 2 bosses**.
 
 ## Screenshots
 
@@ -42,16 +42,16 @@ The demo contains **two complete eras — Prison and Factory — with 6 levels a
 
 ## Features
 
-- **Gunboots-style combat** — shooting down slows your fall; stomping refills ammo and bounces you back up.
-- **Air combo system** — chain kills without landing; cash in on touchdown for HP, bonus ammo or invincibility. Alternating stomps and shots grants a *style bonus*.
+- **Gunboots-style combat**: shooting down slows your fall; stomping refills ammo and bounces you back up.
+- **Air combo system**: chain kills without landing; cash in on touchdown for HP, bonus ammo or invincibility. Alternating stomps and shots grants a *style bonus*.
 - **11 weapons** with distinct bullet behaviours: homing, piercing, ricochet, explosive, split, burst, spread and a hold-to-fire laser.
 - **16 perks** chosen after each level (Glass Cannon, Vampire, Blast Stomp, Jetpack…).
-- **2 eras, 6 levels, 2 bosses** — the Prison *Warden* and the Factory *Loader*, each with telegraphed, position-aware attack patterns.
-- **10 enemy types** — patrollers, chasers, wall-climbers, dive-bombers, bombers, chargers and armoured bruisers.
-- **Procedural generation** — chunk-based level streaming, squad formations, zone templates and difficulty that ramps within every level.
-- **Rest rooms** — Shop, Money (6 challenge variants, including mimic chests) and Weapon rooms.
-- **Urge hazard** — a rising danger zone that pushes you to keep descending.
-- **Game feel** — hitstop, screen shake, parallax backgrounds, death VFX, per-era music and 40+ SFX.
+- **2 eras, 6 levels, 2 bosses**: the Prison *Warden* and the Factory *Loader*, each with telegraphed, position-aware attack patterns.
+- **10 enemy types**: patrollers, chasers, wall-climbers, dive-bombers, bombers, chargers and armoured bruisers.
+- **Procedural generation**: chunk-based level streaming, squad formations, zone templates and difficulty that ramps within every level.
+- **Rest rooms**: Shop, Money (6 challenge variants, including mimic chests) and Weapon rooms.
+- **Urge hazard**: a rising danger zone that pushes you to keep descending.
+- **Game feel**: hitstop, screen shake, parallax backgrounds, death VFX, per-era music and 40+ SFX.
 - **Achievements**, pause menu, audio options and **full gamepad support**.
 
 ## Controls
@@ -70,7 +70,7 @@ The demo contains **two complete eras — Prison and Factory — with 6 levels a
 ### Download
 
 Grab the latest build for **Windows** or **Linux** from the [Releases page](../../releases/latest).
-They are single-file executables — no installation needed.
+They are single-file executables: no installation needed.
 
 > On Linux, mark the file as executable first: `chmod +x DiveHeist.x86_64`.
 
@@ -123,11 +123,11 @@ dive-heist/
 
 ## Technical highlights
 
-- **Chunk streaming** — the world is spawned and freed in chunks around the camera, which only ever moves down.
-- **Signal-driven architecture** — gameplay systems communicate via signals connected in code; global services (`SFX`, `Achievements`, `Settings`) are autoloads.
-- **Custom-drawn HUD** — ammo bar, HP pips, combo meter and perk icons rendered with `_draw()`.
-- **Hitstop without freezing the game loop** — the world pauses the tree while its own timers keep running (`PROCESS_MODE_ALWAYS`).
-- **Linted code** — GDScript is checked with [`gdtoolkit`](https://github.com/Scony/godot-gdscript-toolkit):
+- **Chunk streaming**: the world is spawned and freed in chunks around the camera, which only ever moves down.
+- **Signal-driven architecture**: gameplay systems communicate via signals connected in code; global services (`SFX`, `Achievements`, `Settings`) are autoloads.
+- **Custom-drawn HUD**: ammo bar, HP pips, combo meter and perk icons rendered with `_draw()`.
+- **Hitstop without freezing the game loop**: the world pauses the tree while its own timers keep running (`PROCESS_MODE_ALWAYS`).
+- **Linted code**: GDScript is checked with [`gdtoolkit`](https://github.com/Scony/godot-gdscript-toolkit):
   ```bash
   pip install gdtoolkit
   gdlint Scenes/
@@ -138,11 +138,11 @@ See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the full technical refere
 
 ## Roadmap
 
-- [x] Era 1 — Prison (3 levels + Warden boss)
-- [x] Era 2 — Factory (3 levels + Loader boss)
-- [ ] Era 3 — Laboratory
-- [ ] Era 4 — Bank
-- [ ] Era 5 — Bank escape
+- [x] Era 1: Prison (3 levels + Warden boss)
+- [x] Era 2: Factory (3 levels + Loader boss)
+- [ ] Era 3: Laboratory
+- [ ] Era 4: Bank
+- [ ] Era 5: Bank escape
 
 ## Credits
 
@@ -159,4 +159,4 @@ drones, explosions, guns, UI font) and Scraper cyberpunk packs. Used under their
 
 The **source code** is released under the [MIT License](LICENSE).
 Art and audio assets are **not** covered by the MIT license and remain under their
-original licenses — see [Credits](#credits).
+original licenses; see [Credits](#credits).
